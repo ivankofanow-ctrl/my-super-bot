@@ -1,0 +1,8 @@
+{
+  "build": {
+    "builder": "railpack"
+  },
+  "deploy": {
+    "startCommand": "python script.py"
+  }
+}
